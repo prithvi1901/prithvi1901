@@ -108,7 +108,7 @@ What this shows: I can think rigorously about algorithms, write formal proofs, a
 ## 📬 Let's Connect
 
 - **Email:** soni.raj.prithvi@gmail.com
-- **LinkedIn:** [Your LinkedIn](https://www.linkedin.com/in/prithvi-raj-soni-854125265/?skipRedirect=true)
+- **LinkedIn:**(https://www.linkedin.com/in/prithvi-raj-soni-854125265/?skipRedirect=true)
 - - **University:** Computer Science, University of Manitoba
 
 ---
