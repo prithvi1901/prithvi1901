@@ -1,118 +1,61 @@
-# Hi, I'm Prithvi 👋
-
-**Full-Stack Engineer** | System Design & Optimization | Algorithms & Database Architecture
-
-Computer Science student at the University of Manitoba. I build systems that are correct, efficient, and maintainable. I approach problems with algorithmic rigor and implement solutions with architectural thoughtfulness.
-
+# Hi, I'm Prithvi 
+ 
+I'm a 4th year Computer Science student at the University of Manitoba, graduating in 2027. I like backend work, databases and algorithms, and I build full-stack apps with teams.
+ 
 ---
-
-## What I Do
-
-**Design & Build Systems**
-- Full-stack applications from database schema to user interface
-- Layered architectures with clear separation of concerns
-- Production-grade REST APIs with Spring Boot
-- React frontends that consume complex APIs
-
-**Solve Hard Problems**
-- Algorithm design: divide-and-conquer, greedy, dynamic programming, local search
-- Complexity analysis: big-O notation, amortized analysis, cost models
-- Approximation algorithms for NP-hard problems
-- Advanced data structures: AVL trees, union-find, segment trees
-
-**Optimize Performance**
-- Database schema design with normalization and indexing
-- SQL query optimization and execution plan analysis
-- Trade-off analysis: memory vs. speed, consistency vs. availability
-- Identifying bottlenecks and optimization opportunities
-
+ 
+## 📌 Projects
+ 
+### [BisonRides](https://github.com/BisonRIdes/Comp4350Project)
+**Ride sharing web app for University of Manitoba students** · [Live app](https://app.bisonrides.me) · [API docs](https://bisonrides-api.onrender.com/docs)
+ 
+Drivers post rides to and from campus. Riders find them on a map, request a seat, chat and pay. Built by a team for COMP 4350.
+ 
+What I worked on:
+- REST endpoints for rides, with tests and OpenAPI docs
+- Editing and deleting rides, across the API and the React pages
+- Profile editing and login rate limiting
+- A large share of the frontend test suite, which runs in CI on every pull request
+ 
+**Tech:** React, TypeScript, FastAPI, PostgreSQL, Stripe, Docker, GitHub Actions
+ 
 ---
-
-## 🛠 Technical Stack
-
-**Languages & Frameworks**
-- Java (Spring Boot, Spring Data JPA, design patterns, dependency injection)
-- SQL (PostgreSQL, MySQL, SQLite, SQL Server) — deep understanding
-- React, JavaScript, HTML/CSS
-- Python (algorithms, data processing)
-
-**Core Skills**
-- System architecture & design
-- Database design & optimization
-- Algorithm analysis & implementation
-- Full-stack development
-- API design (REST, OpenAPI/Swagger)
-- Testing (JUnit, Mockito, React Testing Library)
-
-**Tools**
-- Git, Maven, Docker, Linux
-- Database tools (pgAdmin, query analyzers)
-- API testing (Postman, Swagger UI)
-
+ 
+### [Nitrogen](https://github.com/mm-xo/Nitrogen)
+**Campus alerts app for the Fort Garry campus**
+ 
+Students post and browse alerts for food, safety, events and lost items on a live map and a feed. It started as a hackathon project and runs in demo mode with no server setup.
+ 
+What I worked on: the first versions of the create alert form, the alerts list, and the app navigation and theme.
+ 
+**Tech:** React Native, Expo, Supabase
+ 
 ---
-
-## 📌 Featured Projects
-
-### [MyCloset](https://github.com/yourusername/mycloset)
-**Full-stack wardrobe management with intelligent recommendation engine**
-
-Demonstrates complete system design from requirements to deployment:
-
-- **Architecture:** Layered design (Controller → Service → Repository) with dependency injection, enabling testability and maintainability
-- **Database:** Normalized PostgreSQL schema with strategic indexing for query performance; complex queries with joins and aggregations
-- **Algorithm:** Outfit recommendation engine using greedy selection, color theory compatibility, and frequency analysis
-- **Full-Stack:** Spring Boot REST API + React frontend, complete CRUD operations, user authentication with JWT
-
-What I learned: How to structure a project so different team members can work independently; how to optimize queries; how to design APIs that are intuitive to consume.
-
-**Tech:** Java • Spring Boot • PostgreSQL • React • JPA • REST API
-
+ 
+### [Football Database](https://github.com/harrehmatsingh/Football-Data-SQL-Project)
+**Relational database and command line app for football statistics**
+ 
+A 15 table SQL Server schema covering players, clubs, games, transfers and injuries. A Java program loads the data from CSV files and runs about 20 queries from a menu, using prepared statements. Built by a team of three for COMP 3380. It needs access to a SQL Server instance to run.
+ 
+**Tech:** Java, JDBC, SQL Server
+ 
 ---
-
-### [Database & Analytics Project](https://github.com/yourusername/football-analytics)
-**Enterprise database with REST API and analytics dashboard**
-
-- **Schema Design:** Normalized relational model handling complex domain (sports statistics, teams, players, matches)
-- **Query Optimization:** ~20 analytical queries optimized for performance; analyzed execution plans and added strategic indexes
-- **API:** Migrated from SQL Server to SQLite; built REST API backend to decouple database from consumers
-- **Frontend:** Reporting dashboard in React showing insights, summaries, and trends
-
-What I learned: How to identify query bottlenecks; how to design schemas that support diverse queries; how to handle database migrations.
-
-**Tech:** PostgreSQL • SQL (Complex queries) • REST API • React
-
+ 
+## 🛠 Skills
+ 
+- **Languages:** Java, SQL, Python, TypeScript, JavaScript
+- **Backend and data:** FastAPI, REST APIs, PostgreSQL, SQL Server, schema design
+- **Frontend:** React, React Native
+- **Testing and tools:** pytest, Vitest, React Testing Library, JUnit, Git, Docker, GitHub Actions
+ 
+**Algorithms coursework (COMP 3170):** amortized analysis, approximation algorithms, divide and conquer, balanced search trees and correctness proofs.
+ 
 ---
-
-### Algorithm Assignments (COMP 3170)
-**Rigorous algorithm design and complexity analysis**
-
-- **Amortized Analysis:** Aggregate, accounting, and potential methods; analyzed non-trivial data structures
-- **Approximation Algorithms:** Designed greedy algorithms for NP-hard problems with worst-case approximation bounds
-- **Data Structures:** AVL tree successor/predecessor proofs; union-find for amortized performance; segment trees
-- **Proof Writing:** Formal correctness proofs and complexity analysis
-
-What this shows: I can think rigorously about algorithms, write formal proofs, and understand why certain solutions are better than others.
-
----
-
-## 🎓 Key Principles I Follow
-
-✓ **Write code that's easy to understand and change** — clear naming, small methods, comments for complex logic  
-✓ **Design before coding** — think through architecture, data models, and APIs upfront  
-✓ **Understand trade-offs** — performance vs. maintainability, consistency vs. availability, etc.  
-✓ **Test thoroughly** — unit tests for business logic, integration tests for APIs, manual testing for UX  
-✓ **Optimize intentionally** — measure first, optimize based on data, don't premature optimize  
-
----
-
-## 📬 Let's Connect
-
+ 
+## 📬 Contact
+ 
 - **Email:** soni.raj.prithvi@gmail.com
-- **LinkedIn:**(https://www.linkedin.com/in/prithvi-raj-soni-854125265/?skipRedirect=true)
-- - **University:** Computer Science, University of Manitoba
-
----
-
-**I'm interested in roles where I can apply algorithmic thinking to real-world problems and grow into system architecture and distributed systems.**
-
-*Last updated: May 2026*
+- **LinkedIn:** [prithvi-raj-soni](https://www.linkedin.com/in/prithvi-raj-soni-854125265/)
+ 
+*Last updated: January 2027*
+ 
